@@ -1,22 +1,62 @@
-# 🔥 산불 3D 시뮬레이터 (Wildfire 3D Simulation & Control System)
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.8-blue.svg)](https://www.typescriptlang.org/)
-[![React](https://img.shields.io/badge/React-19.0-61dafb.svg)](https://react.dev/)
-[![Three.js](https://img.shields.io/badge/Three.js-r186-black.svg)](https://threejs.org/)
-[![Vite](https://img.shields.io/badge/Vite-6.2-646cff.svg)](https://vitejs.dev/)
-[![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-v4-38bdf8.svg)](https://tailwindcss.com/)
-
-**산불 3D 시뮬레이터**는 WebGL(Three.js)과 세포 자동자(Cellular Automata), 그리고 산불 확산 물리 수식(Rothermel Model 변형)을 융합하여 개발된 **고정밀 3D 실시간 광역 산불 발화 및 확산 관제 시뮬레이션 대시보드**입니다.
-
-사용자는 실제 백두대간 산악 지형을 닮은 **$10\text{km} \times 10\text{km}$ ($100\text{ km}^2$, 10,000 ha)** 규모의 3D 초대형 산림 모델 위에서 임의 지점을 클릭하여 산불을 발화시키고, 영동 양간지풍·겨울 한파 건조·폭염 가뭄 등 극한 기상 인자(기온 $-10\sim 48^\circ\text{C}$, 습도 $5\sim 100\%$, 풍속 $0\sim 45\text{m/s}$)를 실시간으로 변경하며 불길이 능선과 골짜기를 타고 번져나가는 과정을 모니터링할 수 있습니다.
-
 <div align="center">
-  <img src="docs/images/hero_dashboard.jpg" alt="산불 3D 시뮬레이터 메인 대시보드" width="100%" style="border-radius: 8px; box-shadow: 0 8px 30px rgba(0,0,0,0.6);" />
-  <p align="center"><em>▲ 100 km² 백두대간급 초대형 3D 산악 지형 및 실시간 산불 확산 WebGL 관제 대시보드</em></p>
+
+![산불 3D 시뮬레이터 Banner](./docs/assets/banner.svg)
+
+# 산불 3D 시뮬레이터
+
+**Three.js · 세포 자동자 · Rothermel 확산 모델 기반 3D 광역 산불 발화·진화 관제 시뮬레이터**  
+*3D Wildfire Ignition, Rothermel Spread Physics & Aerial Suppression Control Simulator*
+
+![Three.js](https://img.shields.io/badge/Three.js-3D_WebGL-000000?style=flat-square&logo=threedotjs&logoColor=white) ![Physics](https://img.shields.io/badge/Physics-Rothermel_CA-DC2626?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-React_19-3178C6?style=flat-square&logo=typescript&logoColor=white) [![License: MIT](https://img.shields.io/badge/License-MIT-EF4444?style=flat-square)](./LICENSE) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-EF4444?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/wildfire/)
+
+[🌐 라이브 데모](https://ll7098ll.github.io/wildfire/) · [✨ 핵심 기능](#-핵심-기능) · [🏗️ 아키텍처 & 흐름](#️-아키텍처-및-워크플로) · [📖 상세 문서](#-상세-안내-및-가이드)
+
 </div>
 
 ---
+
+## ✨ 핵심 기능
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f1.svg" width="32" align="left" hspace="10" alt="Rothermel 기반 세포 자동자 확산 엔진" />
+      <strong>Rothermel 기반 세포 자동자 확산 엔진</strong><br/><br/>
+      지형 경사도, 풍향·풍속, 연료 종류와 수분 함량을 물리 수식으로 결합해 현실적인 산불 확산 속도를 계산합니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f2.svg" width="32" align="left" hspace="10" alt="실시간 3D 지형·화염·연기 시각화" />
+      <strong>실시간 3D 지형·화염·연기 시각화</strong><br/><br/>
+      Three.js WebGL 씬 위에 산악 지형, 식생 밀도, 불꽃 전선, 연기 플룸과 탄화 구역을 60fps로 렌더링합니다.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f3.svg" width="32" align="left" hspace="10" alt="방화선 구축 & 헬기 진화 관제 도구" />
+      <strong>방화선 구축 & 헬기 진화 관제 도구</strong><br/><br/>
+      사용자가 직접 방화선을 설정하거나 진화 자원을 투입하며 실시간 피해 면적과 확산 그래프(Recharts)를 모니터링합니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f4.svg" width="32" align="left" hspace="10" alt="재난 안전 · 환경과학 탐구 활용" />
+      <strong>재난 안전 · 환경과학 탐구 활용</strong><br/><br/>
+      기상 조건 변화에 따른 대형 산불 위험도를 실험적으로 비교하며 재난 대응 의사결정을 체험할 수 있습니다.
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🏗️ 아키텍처 및 워크플로
+
+<div align="center">
+
+![산불 3D 시뮬레이터 Architecture & Workflow](./docs/assets/architecture.svg)
+
+</div>
+
+---
+
+## 📖 상세 안내 및 가이드
 
 ## 📌 주요 특징 (Key Features)
 

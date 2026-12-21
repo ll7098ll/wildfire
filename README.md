@@ -7,7 +7,7 @@
 **Three.js · 세포 자동자 · Rothermel 확산 모델 기반 3D 광역 산불 발화·진화 관제 시뮬레이터**  
 *3D Wildfire Ignition, Rothermel Spread Physics & Aerial Suppression Control Simulator*
 
-![Three.js](https://img.shields.io/badge/Three.js-3D_WebGL-000000?style=flat-square&logo=threedotjs&logoColor=white) ![Physics](https://img.shields.io/badge/Physics-Rothermel_CA-DC2626?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-React_19-3178C6?style=flat-square&logo=typescript&logoColor=white) [![License: MIT](https://img.shields.io/badge/License-MIT-EF4444?style=flat-square)](./LICENSE) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-EF4444?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/wildfire/)
+![Three.js](https://img.shields.io/badge/Three.js-3D_WebGL-000000?style=flat-square&logo=threedotjs&logoColor=white) ![Physics](https://img.shields.io/badge/Physics-Rothermel_CA-DC2626?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-React_19-3178C6?style=flat-square&logo=typescript&logoColor=white) [![License: MIT](https://img.shields.io/badge/License-MIT-EF4444?style=flat-square)](./LICENSE) [![Deploy](https://github.com/ll7098ll/wildfire/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/ll7098ll/wildfire/actions/workflows/deploy-pages.yml) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-EF4444?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/wildfire/)
 
 [🌐 라이브 데모](https://ll7098ll.github.io/wildfire/) · [✨ 핵심 기능](#-핵심-기능) · [🔄 아키텍처](#-아키텍처-및-워크플로) · [🚀 빠른 시작](#-빠른-시작-quick-start) · [📁 프로젝트 구조](#-프로젝트-구조-directory-structure)
 
@@ -32,7 +32,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./docs/assets/icons/f3.svg" width="32" align="left" hspace="10" alt="방화선 구축 & 헬기 진화 관제 도구" />
+      <img src="./docs/assets/icons/f3.svg" width="32" align="left" hspace="10" alt="방화선 구축 &amp; 헬기 진화 관제 도구" />
       <strong>방화선 구축 & 헬기 진화 관제 도구</strong><br/><br/>
       사용자가 직접 방화선을 설정하거나 진화 자원을 투입하며 실시간 피해 면적과 확산 그래프(Recharts)를 모니터링합니다.
     </td>
@@ -186,8 +186,8 @@
 
 ```bash
 # 1. 저장소 클론
-git clone https://github.com/your-username/wildfire-3d-simulation.git
-cd wildfire-3d-simulation
+git clone https://github.com/ll7098ll/wildfire.git
+cd wildfire
 
 # 2. 패키지 설치
 npm install

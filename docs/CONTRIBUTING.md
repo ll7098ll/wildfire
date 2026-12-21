@@ -16,11 +16,11 @@
 
 ```bash
 # 1. 개인 GitHub 계정으로 저장소를 Fork한 후 로컬에 Clone합니다.
-git clone https://github.com/your-username/wildfire-3d-simulation.git
-cd wildfire-3d-simulation
+git clone https://github.com/your-username/wildfire.git
+cd wildfire
 
 # 2. 업스트림 원격 저장소 추가
-git remote add upstream https://github.com/original-owner/wildfire-3d-simulation.git
+git remote add upstream https://github.com/ll7098ll/wildfire.git
 
 # 3. 의존성 설치
 npm install
